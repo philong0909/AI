@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Nhận Diện Cảm Xúc</title>
+  <script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.0/dist/face-api.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🤖 AI Nhận Diện Cảm Xúc</h1>
+      <p>Camera thực tế • Phân tích cảm xúc • Lời khuyên ngay lập tức</p>
+    </div>
+
+    <div class="video-container">
+      <video id="video" autoplay muted playsinline></video>
+      <canvas id="overlay" class="overlay"></canvas>
+    </div>
+
+    <!-- Nút camera -->
+    <div class="camera-controls">
+      <button id="toggleCamera">📷 Bật Camera</button>
+    </div>
+
+    <div class="result">
+      <div id="emotion" class="emotion">Đang tải models...</div>
+      <div id="advice" class="advice">Vui lòng chờ camera và models tải xong</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
